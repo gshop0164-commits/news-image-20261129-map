@@ -254,6 +254,20 @@ def draw_map(draw):
     draw.rectangle([MAP_X0, MAP_Y0, MAP_X1, MAP_Y1], outline=NAVY, width=3)
 
 
+def draw_ocean_labels(draw):
+    """Muted ocean names, so the map reads as an atlas at a glance."""
+    fnt = font("DejaVuSans-Bold.ttf", 15)
+    colour = (88, 118, 143)
+    for text, lon, lat in (
+        ("ATLANTIC OCEAN", -30, 5),
+        ("PACIFIC OCEAN", -145, -5),
+        ("INDIAN OCEAN", 85, -35),
+    ):
+        x, y = project(lon, lat)
+        w = draw.textlength(text, font=fnt)
+        draw.text((x - w / 2, y - 8), text, font=fnt, fill=colour)
+
+
 def draw_markers(draw):
     for num, lon, lat, label, side, _head, _sum in STORIES:
         x, y = project(lon, lat)
@@ -316,6 +330,7 @@ def main():
     draw.text((cx - 5, cy - 40), "N", font=F_LABEL, fill=GOLD)
 
     draw_map(draw)
+    draw_ocean_labels(draw)
     draw_markers(draw)
     draw_legend(draw)
 
