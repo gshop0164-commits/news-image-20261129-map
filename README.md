@@ -1,8 +1,8 @@
 # Latent Atlas — 29 November 2026
 
-![news-image-20261129](https://make.fun/badge/news-image-20261129.svg)
-![rank](https://make.fun/badge/news-image-20261129/gshop0164-commits/news-image-20261129-map/rank.svg)
-![reward](https://make.fun/badge/news-image-20261129/gshop0164-commits/news-image-20261129-map/reward.svg)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/gshop0164-commits/news-image-20261129-map/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/gshop0164-commits/news-image-20261129-map/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A stylised world map summing up Sunday 29 November 2026's world news in one
 image: six numbered markers pinned to where the day's most consequential
